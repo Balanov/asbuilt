@@ -305,6 +305,8 @@ distinction between them is the whole point of the memory rules.
 
 - [pact-conformance](https://github.com/Balanov/pact-conformance) — a GitHub Action that verifies a payment trail in CI and ships a badge.
 - [awesome-pact](https://github.com/Balanov/awesome-pact) — implementations, merchants, adapters and writing about verifiable agent payments. Add yours in one line.
+- [when an agent stops working](https://balanov.pro/ai-agent-not-working/) - practical page on balanov.pro (in Russian)
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Fork it, change it, ship it.
