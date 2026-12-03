@@ -20,6 +20,18 @@
   </p>
 </div>
 
+**The problem.** A data centre's documentation says what the machine should be; nobody can say what it actually is right now.
+
+**What you get.**
+
+- Reads the as-built truth of the server: the hardware, the firmware, the configuration.
+- 33 rules that matter for data centre hardware, checked against reality.
+- No root and no dependencies - one static binary you run as a normal user.
+- Measures the performance loss of the safety configuration, not just its presence.
+- A report you can attach to an audit.
+- MIT, and it works on the machine it describes.
+
+
 ASBUILT is the as-built truth of a server. It reads what the machine actually
 is, judges it against the rules that matter for data centre hardware, and prints
 the verdict with the evidence and, where the arithmetic allows it, the measured
